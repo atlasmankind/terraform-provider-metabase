@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/occam-bci/terraform-provider-metabase/metabase"
+	"github.com/atlasmankind/terraform-provider-metabase/metabase"
 	"github.com/hashicorp/terraform-plugin-testing/helper/resource"
 )
 

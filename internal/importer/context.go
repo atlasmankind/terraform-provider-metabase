@@ -1,7 +1,7 @@
 package importer
 
 import (
-	"github.com/occam-bci/terraform-provider-metabase/metabase"
+	"github.com/atlasmankind/terraform-provider-metabase/metabase"
 )
 
 // A card imported from the Metabase API and converted to HCL.

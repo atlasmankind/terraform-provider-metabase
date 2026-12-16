@@ -1,4 +1,4 @@
-module github.com/occam-bci/terraform-provider-metabase
+module github.com/atlasmankind/terraform-provider-metabase
 
 go 1.24.0
 
