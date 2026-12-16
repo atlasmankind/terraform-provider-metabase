@@ -4,13 +4,13 @@ set -e
 echo "Preparing to push terraform-provider-metabase to GitHub..."
 echo ""
 echo "Make sure you have created a private repository at:"
-echo "https://github.com/occam-bci/terraform-provider-metabase"
+echo "https://github.com/atlasmankind/terraform-provider-metabase"
 echo ""
 read -p "Press Enter to continue or Ctrl+C to cancel..."
 
-# Change remote to occam-bci
+# Change remote to atlasmankind
 echo "Updating git remote..."
-git remote set-url origin git@github.com:occam-bci/terraform-provider-metabase.git
+git remote set-url origin git@github.com:atlasmankind/terraform-provider-metabase.git
 
 # Add modified files
 echo "Adding modified files..."
@@ -45,4 +45,4 @@ git push -u origin main
 echo ""
 echo "✅ Successfully pushed to GitHub!"
 echo ""
-echo "Repository: https://github.com/occam-bci/terraform-provider-metabase"
+echo "Repository: https://github.com/atlasmankind/terraform-provider-metabase"

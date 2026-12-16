@@ -9,7 +9,7 @@ import (
 	"maps"
 	"text/template"
 
-	"github.com/occam-bci/terraform-provider-metabase/metabase"
+	"github.com/atlasmankind/terraform-provider-metabase/metabase"
 )
 
 // The template producing a `metabase_card` Terraform resource definition.

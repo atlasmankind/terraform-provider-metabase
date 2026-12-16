@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/occam-bci/terraform-provider-metabase/metabase"
+	"github.com/atlasmankind/terraform-provider-metabase/metabase"
 	"github.com/hashicorp/terraform-plugin-framework/providerserver"
 	"github.com/hashicorp/terraform-plugin-go/tfprotov6"
 )

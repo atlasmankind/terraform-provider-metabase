@@ -22,8 +22,5 @@ jobs:
       - name: Build provider
         run: make provider
 
-      - name: Build mbtf
-        run: make mbtf
-
       - name: Run tests
         run: make testacc-with-setup

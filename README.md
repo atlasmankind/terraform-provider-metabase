@@ -10,7 +10,7 @@ Add to your Terraform configuration:
 terraform {
   required_providers {
     metabase = {
-      source  = "occam-bci/metabase"
+      source  = "atlasmankind/metabase"
       version = "1.1.0"
     }
   }

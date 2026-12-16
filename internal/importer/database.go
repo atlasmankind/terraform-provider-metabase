@@ -5,7 +5,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/occam-bci/terraform-provider-metabase/metabase"
+	"github.com/atlasmankind/terraform-provider-metabase/metabase"
 )
 
 // A database that has already been defined in Terraform manually, and that can be referenced by resources that are
